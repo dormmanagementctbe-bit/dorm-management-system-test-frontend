@@ -1,0 +1,1 @@
+import{i as e,n as t,t as n}from"./jsx-runtime-u9ycV__7.js";function r(){return(0,i.jsxs)(`div`,{children:[(0,i.jsx)(`h2`,{style:{margin:0,color:`#1d2b3b`},children:`Student Dashboard`}),(0,i.jsx)(`p`,{style:{marginTop:10,color:`#6d7a8b`},children:`Welcome to the student area.`})]})}var i;e((()=>{t(),i=n()}))();export{r as default};

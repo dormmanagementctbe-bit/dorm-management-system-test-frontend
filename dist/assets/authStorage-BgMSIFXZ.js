@@ -1,0 +1,1 @@
+import{i as e}from"./jsx-runtime-u9ycV__7.js";function t(){try{let e=localStorage.getItem(i);if(!e)return null;let t=JSON.parse(e);return!t?.id||!t?.role||!t?.token?null:t}catch{return null}}function n(e){localStorage.setItem(i,JSON.stringify(e))}function r(){localStorage.removeItem(i)}var i,a=e((()=>{i=`user`}));export{n as i,t as n,a as r,r as t};
